@@ -1,0 +1,291 @@
+OPERATIONAL NOTES — RETAIL SME LEDGER
+Period: 2023-11-01 to 2026-04-30
+Format: dated short-form entries from owner / floor staff.
+These notes are the unstructured G2 (RAG) corpus.
+========================================================================
+
+05 Nov 2023: Re-arranged the front display - frozen goods now visible from entrance. Footfall pattern looks better.
+
+04 Dec 2023: Festive shopping kicking in early this year. snacks hampers selling fast.
+
+13 Dec 2023: End-of-month payday rush. Lines at the till from 6pm onwards.
+
+18 Dec 2023: Supplier raised wholesale prices on bread again. Customers buying smaller quantities and skipping non-essentials. Margins squeezed.
+
+07 Jan 2024: Public power off all day. Generator running but we throttled the AC and chillers to save fuel. Few customers stayed long.
+
+13 Jan 2024: POS terminals down most of the afternoon. Bank said network issue on their end. Cash-only mode lost us several large baskets.
+
+12 Feb 2024: Wholesaler's truck stuck at a checkpoint in Oshodi. Goods arrived after closing — had to receive after hours.
+
+18 Feb 2024: Strong Saturday. Promo on dairy moved well. Closed with full register.
+
+04 Mar 2024: Festive shopping kicking in early this year. household cleaning hampers selling fast.
+
+08 Mar 2024: Customer told me at the till today that they now shop at three different places for the same basket. Inflation is restructuring buying behaviour.
+
+13 Mar 2024: Tried to negotiate longer credit terms with the cooking oil supplier to manage cash flow under current pricing. They declined.
+
+15 Mar 2024: Inflation pressure visible in basket sizes today. Average ticket 8% smaller than last week despite same customer count.
+
+15 Apr 2024: Logistics partner cancelled today's delivery. Will receive tomorrow. snacks shelves are bare.
+
+18 Apr 2024: Rain meant the bulk delivery van couldn't reverse into the loading bay. Goods stayed on the kerb for two hours.
+
+24 Apr 2024: POS terminals down most of the afternoon. Bank said network issue on their end. Cash-only mode lost us several large baskets.
+
+25 Apr 2024: Strong Saturday. Promo on baby products moved well. Closed with full register.
+
+27 Apr 2024: Wet floor outside the entrance. Put down the matting and a warning sign. Footfall still very low.
+
+28 Apr 2024: Flooding on the access road. Customers from the estate couldn't reach us. Delivery rider also stuck for four hours.
+
+29 Apr 2024: Grid collapse mid-morning. Diesel generator on but the cost of running it all day hurts the day's margin.
+
+01 May 2024: Logistics issue meant we ran out of biscuits by 11am. Customers walked out empty-handed.
+
+15 May 2024: Renegotiated the lease with the landlord for the back office. Slight increase but secured for another two years.
+
+24 May 2024: Stocktake completed. Inventory variance minimal compared to last quarter.
+
+26 May 2024: Loyalty card programme update — twenty-five sign-ups before noon today.
+
+29 May 2024: Roof leak above the back stockroom during the storm. Mopped up but lost some stock to water damage.
+
+01 Jun 2024: Rain plus traffic on Third Mainland meant the morning was dead. Picked up slightly after 1pm when it cleared.
+
+02 Jun 2024: Quiet weekday. Used the afternoon to clean the chillers and rotate stock by expiry date.
+
+05 Jun 2024: Truck arrived four hours late. Lost lunchtime customers who came looking for items not yet on shelves.
+
+06 Jun 2024: Roof leak above the loading bay during the storm. Mopped up but lost some stock to water damage.
+
+07 Jun 2024: Public power off all day. Generator running but we throttled the AC and chillers to save fuel. Few customers stayed long.
+
+12 Jun 2024: POS terminals down most of the afternoon. Bank said network issue on their end. Cash-only mode lost us several large baskets.
+
+21 Jun 2024: Strong Saturday. Promo on rice moved well. Closed with full register.
+
+25 Jun 2024: Flooding on the access road. Customers from the estate couldn't reach us. Delivery rider also stuck for five hours.
+
+29 Jun 2024: Distributor short-shipped household cleaning. Only got half the order. Manager promised the rest by Wednesday.
+
+03 Jul 2024: Customer parking flooded by mid-morning. Had to direct drop-offs to the side street.
+
+05 Jul 2024: Storm warning kept most shoppers home. Only regulars came through.
+
+08 Jul 2024: POS terminals down most of the afternoon. Bank said network issue on their end. Cash-only mode lost us several large baskets.
+
+25 Jul 2024: Storm warning kept most shoppers home. Only regulars came through.
+
+25 Jul 2024: Wholesaler's truck stuck at a checkpoint in Mile 2. Goods arrived after closing — had to receive after hours.
+
+30 Jul 2024: Strong Saturday. Promo on noodles moved well. Closed with full register.
+
+03 Aug 2024: POS rejected transactions for about two hours. Switched to transfer-only but several customers couldn't or wouldn't.
+
+04 Aug 2024: Rained the entire trading day. Quiet shop. Used the downtime to reorganise the chiller aisle.
+
+04 Aug 2024: Restock truck delayed - driver reported breakdown near Lagos-Ibadan expressway. Three SKUs sold out by midday.
+
+05 Aug 2024: Supplier delivery disruption - they cited fuel queues. Inventory gap on several fast-moving household cleaning lines.
+
+05 Aug 2024: Grid collapse mid-morning. Diesel generator on but the cost of running it all day hurts the day's margin.
+
+07 Aug 2024: Storm warning kept most shoppers home. Only regulars came through.
+
+08 Aug 2024: Strong Saturday. Promo on noodles moved well. Closed with full register.
+
+13 Aug 2024: Public power off all day. Generator running but we throttled the AC and chillers to save fuel. Few customers stayed long.
+
+18 Aug 2024: Heavy downpour from morning. Foot traffic almost non-existent before 2pm. Few walk-ins after that.
+
+18 Aug 2024: Cold-chain delivery delayed in transit. Some cooking oil items had to be discarded on arrival.
+
+31 Aug 2024: Renegotiated the lease with the landlord for the back office. Slight increase but secured for another two years.
+
+04 Sep 2024: Heavy downpour from morning. Foot traffic almost non-existent before 2pm. Few walk-ins after that.
+
+06 Sep 2024: Strong Saturday. Promo on frozen goods moved well. Closed with full register.
+
+18 Sep 2024: Stocktake completed. Inventory variance minimal compared to last quarter.
+
+23 Sep 2024: Grid collapse mid-morning. Diesel generator on but the cost of running it all day hurts the day's margin.
+
+30 Sep 2024: Bulk corporate order for snacks dispatched on time. Customer pleased.
+
+02 Oct 2024: Quiet weekday. Used the afternoon to clean the chillers and rotate stock by expiry date.
+
+06 Oct 2024: Heavy rain again. Sent the casuals home early — not enough trade to justify the wages.
+
+08 Oct 2024: Loyalty card programme update — twenty-five sign-ups before noon today.
+
+12 Oct 2024: Met with a potential new supplier for snacks. Pricing is competitive — will sample next month.
+
+14 Oct 2024: End-of-month payday rush. Lines at the till from 7pm onwards.
+
+27 Oct 2024: End-of-month payday rush. Lines at the till from 5pm onwards.
+
+29 Oct 2024: End-of-month payday rush. Lines at the till from 6pm onwards.
+
+06 Nov 2024: Hired a new floor assistant for the front display. Should help with weekend coverage.
+
+14 Nov 2024: Distributor short-shipped snacks. Only got half the order. Manager promised the rest by Wednesday.
+
+20 Nov 2024: Driver took a wrong turn around Oshodi and arrived three hours behind schedule. Affected the lunch trade.
+
+24 Nov 2024: Margin on noodles now thinner than two months ago even after the shelf price increase. Supplier pass-through is faster than ours.
+
+27 Nov 2024: Supplier raised wholesale prices on baby products again. Customers buying smaller quantities and skipping non-essentials. Margins squeezed.
+
+28 Nov 2024: Margin on snacks now thinner than two months ago even after the shelf price increase. Supplier pass-through is faster than ours.
+
+29 Nov 2024: Margin on cooking oil now thinner than two months ago even after the shelf price increase. Supplier pass-through is faster than ours.
+
+27 Dec 2024: Pre-festive stock arrived ahead of schedule. household cleaning now fully stocked for the season.
+
+15 Jan 2025: Quiet weekday. Used the afternoon to clean the chillers and rotate stock by expiry date.
+
+26 Jan 2025: Re-arranged the front display - bread now visible from entrance. Footfall pattern looks better.
+
+29 Jan 2025: Tested a new SKU in rice. Sold twelve units by close — worth keeping on the shelf.
+
+13 Feb 2025: Distributor emailed new price list. Up 6% on most lines. Third hike this quarter.
+
+13 Feb 2025: Delivery missed the cut-off. Had to apologise to two corporate customers who came to collect bulk detergent orders.
+
+15 Feb 2025: Supplier raised wholesale prices on frozen goods again. Customers buying smaller quantities and skipping non-essentials. Margins squeezed.
+
+16 Feb 2025: One POS terminal failed completely. Routing all sales through the single working one — queues built up fast.
+
+04 Mar 2025: Loyalty card programme update — twenty-five sign-ups before noon today.
+
+24 Mar 2025: Re-arranged the front display - cooking oil now visible from entrance. Footfall pattern looks better.
+
+29 Mar 2025: Repaired the back stockroom flooring tiles that had been cracked since the rains. Cleaner look.
+
+06 Apr 2025: Repaired the back office flooring tiles that had been cracked since the rains. Cleaner look.
+
+14 Apr 2025: End-of-month payday rush. Lines at the till from 5pm onwards.
+
+20 Apr 2025: New supplier arrangement for snacks came through. Better margins and fresher stock.
+
+27 Apr 2025: Quiet weekday. Used the afternoon to clean the chillers and rotate stock by expiry date.
+
+29 Apr 2025: Heavy downpour from morning. Foot traffic almost non-existent before 2pm. Few walk-ins after that.
+
+29 Apr 2025: Supplier delivery disruption - they cited fuel queues. Inventory gap on several fast-moving baby products lines.
+
+30 Apr 2025: Bank network outage. Had to turn customers away who only carried cards. Frustrating day.
+
+01 May 2025: Roof leak above the chiller aisle during the storm. Mopped up but lost some stock to water damage.
+
+06 May 2025: Distributor emailed new price list. Up 8% on most lines. Third hike this quarter.
+
+07 May 2025: Posted a notice at the entrance explaining the new prices on household cleaning. Reduces argument at the till.
+
+08 May 2025: Margin on bread now thinner than two months ago even after the shelf price increase. Supplier pass-through is faster than ours.
+
+09 May 2025: Customers complaining about prices all afternoon. A few walked out without buying. Considering absorbing some cost on rice or stocking cheaper alternatives.
+
+10 May 2025: Distributor emailed new price list. Up 12% on most lines. Third hike this quarter.
+
+15 May 2025: Diesel cost for the day was significant — running on generator from 9am to close.
+
+24 May 2025: POS rejected transactions for about three hours. Switched to transfer-only but several customers couldn't or wouldn't.
+
+28 May 2025: Stocktake completed. Inventory variance minimal compared to last quarter.
+
+05 Jun 2025: End-of-month payday rush. Lines at the till from 7pm onwards.
+
+06 Jun 2025: Renegotiated the lease with the landlord for the back office. Slight increase but secured for another two years.
+
+12 Jun 2025: Customer parking flooded by mid-morning. Had to direct drop-offs to the side street.
+
+15 Jun 2025: Repaired the back stockroom flooring tiles that had been cracked since the rains. Cleaner look.
+
+24 Jun 2025: Strong Saturday. Promo on household cleaning moved well. Closed with full register.
+
+03 Jul 2025: Customer parking flooded by mid-morning. Had to direct drop-offs to the side street.
+
+16 Jul 2025: Bank network outage. Had to turn customers away who only carried cards. Frustrating day.
+
+25 Jul 2025: Wet floor outside the entrance. Put down the matting and a warning sign. Footfall still very low.
+
+26 Jul 2025: Rain meant the bulk delivery van couldn't reverse into the loading bay. Goods stayed on the kerb for three hours.
+
+11 Aug 2025: Met with a potential new supplier for frozen goods. Pricing is competitive — will sample next month.
+
+12 Aug 2025: Transfer payments still working but customers don't trust them. Several insisted on coming back later with cash.
+
+13 Aug 2025: Loyalty card programme update — twenty-five sign-ups before noon today.
+
+19 Aug 2025: Wholesaler's truck stuck at a checkpoint in Ikorodu road. Goods arrived after closing — had to receive after hours.
+
+25 Aug 2025: Storm warning kept most shoppers home. Only regulars came through.
+
+08 Sep 2025: Customer parking flooded by mid-morning. Had to direct drop-offs to the side street.
+
+19 Sep 2025: Customer parking flooded by mid-morning. Had to direct drop-offs to the side street.
+
+19 Sep 2025: Logistics partner cancelled today's delivery. Will receive tomorrow. dairy shelves are bare.
+
+21 Sep 2025: Roof leak above the till area during the storm. Mopped up but lost some stock to water damage.
+
+28 Sep 2025: Heavy downpour from morning. Foot traffic almost non-existent before 2pm. Few walk-ins after that.
+
+30 Sep 2025: One POS terminal failed completely. Routing all sales through the single working one — queues built up fast.
+
+02 Oct 2025: Card payments failing intermittently from around 11am. Customers without cash walked away.
+
+03 Oct 2025: New supplier arrangement for biscuits came through. Better margins and fresher stock.
+
+05 Oct 2025: Called the bank's support line three times about the terminal. No useful answer. Lost the lunch peak.
+
+09 Oct 2025: Rain plus traffic on Third Mainland meant the morning was dead. Picked up slightly after 2pm when it cleared.
+
+11 Oct 2025: Heavy downpour from morning. Foot traffic almost non-existent before 2pm. Few walk-ins after that.
+
+11 Oct 2025: Wholesaler's truck stuck at a checkpoint in Oshodi. Goods arrived after closing — had to receive after hours.
+
+12 Oct 2025: Quiet weekday. Used the afternoon to clean the chillers and rotate stock by expiry date.
+
+14 Oct 2025: Renegotiated the lease with the landlord for the loading bay. Slight increase but secured for another two years.
+
+20 Oct 2025: Storm warning kept most shoppers home. Only regulars came through.
+
+20 Oct 2025: Truck arrived two hours late. Lost lunchtime customers who came looking for items not yet on shelves.
+
+22 Oct 2025: Logistics partner cancelled today's delivery. Will receive tomorrow. frozen goods shelves are bare.
+
+31 Oct 2025: Driver took a wrong turn around Ikorodu road and arrived five hours behind schedule. Affected the lunch trade.
+
+11 Nov 2025: Grid collapse mid-morning. Diesel generator on but the cost of running it all day hurts the day's margin.
+
+16 Nov 2025: One POS terminal failed completely. Routing all sales through the single working one — queues built up fast.
+
+17 Nov 2025: Distributor emailed new price list. Up 6% on most lines. Third hike this quarter.
+
+22 Nov 2025: Removed biscuits premium SKU from the shelf — moving too slowly at current price point.
+
+24 Nov 2025: Customer told me at the till today that they now shop at three different places for the same basket. Inflation is restructuring buying behaviour.
+
+26 Dec 2025: New supplier arrangement for cooking oil came through. Better margins and fresher stock.
+
+14 Jan 2026: Strong Saturday. Promo on dairy moved well. Closed with full register.
+
+07 Feb 2026: Sales volume down even though weekend promo on household cleaning ran as planned. Pricing pressure is the obvious culprit.
+
+19 Feb 2026: Strong Saturday. Promo on dairy moved well. Closed with full register.
+
+20 Feb 2026: Renegotiated the lease with the landlord for the loading bay. Slight increase but secured for another two years.
+
+04 Mar 2026: Renegotiated the lease with the landlord for the back stockroom. Slight increase but secured for another two years.
+
+16 Mar 2026: Distributor short-shipped personal care. Only got half the order. Manager promised the rest by Wednesday.
+
+06 Apr 2026: Supplier delivery disruption - they cited fuel queues. Inventory gap on several fast-moving soft drinks lines.
+
+22 Apr 2026: Power out and generator developed a fault around 3pm. Closed an hour early.
+
+29 Apr 2026: Heavy downpour from morning. Foot traffic almost non-existent before 2pm. Few walk-ins after that.
