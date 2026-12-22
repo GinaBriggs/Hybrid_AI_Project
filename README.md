@@ -55,6 +55,8 @@ Prophet wins cross-validation and SARIMAX wins the holdout, so the two are compe
 |---|---|---|---|
 | 0.76 | 0.70 | 0.60 | 0.43 |
 
+*The `ragas_results.csv` in this repo is from an earlier run that was cut short by API rate limits, so several scores are blank. The figures above are from the final run reported in the thesis. Run `python ragas_eval.py` to regenerate the file.*
+
 ## What the evaluation found
 
 1. **Boilerplate contamination.** Context precision first came out at **0.41**. Reading the retrieved chunks showed that a non-evidential header block was surfacing in the top-k for many unrelated queries. Stripping it before embedding raised precision to **0.60**.
